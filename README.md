@@ -12,9 +12,11 @@ I build practical automation pipelines, full-stack internal tools, packaged Wind
 | Repository | Stack | Overview |
 |---|---|---|
 | [**ai-team-os**](https://github.com/NamHocAI/ai-team-os) | TypeScript, React 19, Express 5, Vite | Multi-agent local orchestrator monorepo with signed operation envelopes, approval gates, idempotency keys, and allowlisted workspace sandboxing. |
+| [**episteme-project-management**](https://github.com/NamHocAI/episteme-project-management) | Next.js, Node.js, Express, Prisma, PostgreSQL | Full-stack academic & team project management web application with relational SQL migrations, Zustand state, and E2E/integration test suite. |
+| [**vibetube-youtube-research**](https://github.com/NamHocAI/vibetube-youtube-research) | Python, PyQt6, Gemini API | Desktop creator tool for YouTube keyword research, competitor content breakdown, and niche/RPM analysis. |
+| [**AgentSkill**](https://github.com/NamHocAI/AgentSkill) | TypeScript, Fastify, Prisma, MCP Server | Engineering workflow kit for AI coding agents with security audit scripts, Vitest coverage, and cross-platform installers. |
 | [**SlideAgentSkill**](https://github.com/NamHocAI/SlideAgentSkill) | Python, PPTX Automation, Agent Skills | Modular AI skill automating presentation generation and visual layout verification. |
 | [**academic-skill-master**](https://github.com/NamHocAI/academic-skill-master) | Agent Skills (`SKILL.md`), Cross-Platform | Multi-platform AI assistant skill (Claude Code, Codex, Cursor) with interview-driven configuration and rubric alignment. |
-| [**animateskill**](https://github.com/NamHocAI/animateskill) | Agent Skills, Creative Tooling | Structured motion & animation workflow skill for AI-assisted production. |
 
 ---
 
