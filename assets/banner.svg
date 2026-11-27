@@ -28,8 +28,9 @@
   <rect width="1200" height="280" rx="14" fill="url(#glow2)" />
   <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
 
-  <!-- Top left accent bar -->
+  <!-- Top left accent bar & handle -->
   <rect x="56" y="46" width="44" height="4" rx="2" fill="url(#accent)" />
+  <text x="112" y="53" fill="#38BDF8" font-family="Consolas, ui-monospace, monospace" font-size="14" font-weight="700" letter-spacing="0.6">@NamHocAI</text>
 
   <!-- Availability pill top right -->
   <g transform="translate(812, 38)">
@@ -40,7 +41,6 @@
 
   <!-- Main Title -->
   <text x="56" y="114" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="46" font-weight="800" letter-spacing="1.2">NAM CUNG DINH</text>
-  <text x="466" y="112" fill="#38BDF8" font-family="Consolas, ui-monospace, monospace" font-size="20" font-weight="600">@NamHocAI</text>
 
   <!-- Role Subtitle -->
   <text x="56" y="152" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="20" font-weight="500">
