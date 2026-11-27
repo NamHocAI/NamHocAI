@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Nam Cung Dinh — Full-Stack Automation Engineer, AI Systems Builder, Media Pipelines">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C38" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="12%" cy="90%" r="42%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="14" fill="url(#bg)" />
+  <rect width="1200" height="280" rx="14" fill="url(#grid)" />
+  <rect width="1200" height="280" rx="14" fill="url(#glow1)" />
+  <rect width="1200" height="280" rx="14" fill="url(#glow2)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
+
+  <!-- Top left accent bar -->
+  <rect x="56" y="46" width="44" height="4" rx="2" fill="url(#accent)" />
+
+  <!-- Availability pill top right -->
+  <g transform="translate(812, 38)">
+    <rect width="332" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2" />
+    <circle cx="18" cy="16" r="4.5" fill="#22C55E" />
+    <text x="32" y="20.5" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.2">OPEN FOR FREELANCE &amp; REMOTE • GMT+7</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="56" y="114" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="46" font-weight="800" letter-spacing="1.2">NAM CUNG DINH</text>
+  <text x="466" y="112" fill="#38BDF8" font-family="Consolas, ui-monospace, monospace" font-size="20" font-weight="600">@NamHocAI</text>
+
+  <!-- Role Subtitle -->
+  <text x="56" y="152" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="20" font-weight="500">
+    Full-Stack Automation Engineer  •  AI Systems Builder  •  Video &amp; Media Pipelines
+  </text>
+
+  <!-- Tag pills -->
+  <g transform="translate(56, 184)">
+    <rect width="206" height="34" rx="7" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="16" y="22" fill="#E2E8F0" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="600">Python • TypeScript</text>
+
+    <rect x="220" width="228" height="34" rx="7" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="236" y="22" fill="#E2E8F0" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="600">Next.js • Express • SQL</text>
+
+    <rect x="462" width="232" height="34" rx="7" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="478" y="22" fill="#E2E8F0" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="600">MCP • Multi-Agent OS</text>
+
+    <rect x="708" width="246" height="34" rx="7" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+    <text x="724" y="22" fill="#E2E8F0" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="600">FFmpeg • CapCut • OCR</text>
+  </g>
+
+  <!-- Right subtle terminal graphic -->
+  <g transform="translate(1038, 178)" opacity="0.72">
+    <rect width="106" height="46" rx="8" fill="#0B1120" stroke="#334155" stroke-width="1" />
+    <circle cx="15" cy="14" r="3" fill="#EF4444" />
+    <circle cx="26" cy="14" r="3" fill="#F59E0B" />
+    <circle cx="37" cy="14" r="3" fill="#22C55E" />
+    <text x="14" y="35" fill="#38BDF8" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">&gt;_ ship()</text>
+  </g>
+
+  <!-- Footer line -->
+  <text x="56" y="248" fill="#64748B" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13">
+    Turning repetitive engineering, e-commerce, and content workflows into deterministic, production-ready tools.
+  </text>
+</svg>
